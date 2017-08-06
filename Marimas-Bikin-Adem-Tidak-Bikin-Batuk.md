@@ -1,0 +1,5 @@
+[Marimas Bikin Adem Tidak Bikin Batuk](https://djingkang.blogspot.co.id/2017/08/marimas-bikin-adem-tidak-bikin-batuk.html)
+
+PT. Marimas Putera Kencana adalah perusahaan yang bergerak dalam bidang produksi makanan dan minuman (Food and Beverage) dengan produk utama adalah minuman serbuk.
+Kantor pusat PT. Marimas Putera Kencana berlokasi di Kawasan Industri Candi Gatot Subroto Semarang, Jawa Tengah, Indonesia. Berawal dari perusahaan home industri yang awalnya dikelola dengan sistim manajemen keluarga saat ini telah berkembang menjadi perusahaan berskala nasional dengan distribusi produk meliputi seluruh wilayah Indonesia dan luar negeri.
+Salah satu produk utama yang dihasilkan adalah minuman serbuk dengan rasa buah tropis dengan merek MARIMAS yang merupakan produk dengan varian rasa terbanyak di Indonesia.

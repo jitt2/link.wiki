@@ -1,0 +1,7 @@
+
+[Forum Dan komunitas Pertanian Indonesia- Agrotekologi.web.id](http://pesona.wagomu.id/e43063.html)
+
+Forum Dan komunitas Pertanian Indonesia- Agrotekologi.web.id secara garis besar membagi enam pokok pembahasan yaitu budidaya, ilmu tanah, hama dan pernyakit, klasifikasi tanah, pemulihan tanaman, dan teknologi. Diman dalam enam pokok pembahasan besar itu di bagi lagi menjadi komponen pembahasan yang lebih sepesifik.
+Bagi anda para petani indonesia yang ingin serius dan juga dapat ikut juga membangun pertanian indonesia menjadi lebih maju, anda bisa bergabung kedalam forum agroteknologi, dimana anda dapat menyampaiak ilmu tentang pertanian, atau anda juga bisa bertanya apa bila ada hal-hal yang masih belum begitu mengerti tentang masalah pertanian. Intinya didalam forum itu kita saling sharing tentang pertanian sehingg dapat meningkatkan kualitas serta hasil panen. Untuk dapat bergabung  ke forum pertanian indonesia anda tinggal melakukan pendaftaran saja yang ada pada situs agroteknologi.web.id  https://djingkang.blogspot.co.id/2017/07/forum-dan-komunitas-pertanian-indonesia.html
+
+[Forum Dan komunitas Pertanian Indonesia- Agrotekologi.web.id](https://djingkang.blogspot.co.id/2017/07/forum-dan-komunitas-pertanian-indonesia.html)
